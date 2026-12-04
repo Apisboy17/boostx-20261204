@@ -16,6 +16,7 @@ async function main() {
     for (const link of posts.posts) {
       console.log(link);
     }
+  console.log(`Total: ${posts.posts.length} post`);
   }
 }
 
